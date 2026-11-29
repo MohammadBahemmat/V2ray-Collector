@@ -1,1 +1,6 @@
-hysteria2://vpNJEy@179.61.138.145:36264/?insecure=1&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;sni=de2.jey.cc.cd#%40tootffarangi%F0%9F%8D%93
+hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@pixelcast.wwwinternetvideo.click:443/?insecure=1&amp;sni=pixelcast.wwwinternetvideo.click#%40tootffarangi%F0%9F%8D%93
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.38.117.53:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69#
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.179.237.144:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#
+hysteria2://lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf%3Anp2.1.HJjJucZ0-OZZUq5Njkl48v1gYx7ol9rXjxYXZUxrQdM@n49.neproxy.net:443/#%40tootffarangi%F0%9F%8D%93
+hysteria2://wrSuBorIlf@72.56.116.57:443?insecure=1&amp;sni=hys9.wba-pn.ru#%40tootffarangi%F0%9F%8D%93
+hysteria2://zhangyang@130.61.50.75:6443?insecure=1&amp;sni=130.61.50.75#%40tootffarangi%F0%9F%8D%93
