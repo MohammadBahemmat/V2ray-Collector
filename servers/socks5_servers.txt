@@ -1,2 +1,2 @@
-socks5://DJy1T0dt:sZnD8GTz@144.225.47.25:42000#%F0%9F%9F%A2100@oneclickvpnkeys
-socks5://QyVdo5ks:lcFa8dTH@94.194.165.32:62000#%F0%9F%9F%A298@oneclickvpnkeys
+socks5://164.152.122.199:19100
+socks5://89.163.146.197:1080
