@@ -1,6 +1,2 @@
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@18.143.147.38:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337/?sni=mother-earth.fyi#%23%EF%B8%8F%E2%83%A311@oneclickvpnkeys
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337/?sni=mother-earth.fyi#%23%EF%B8%8F%E2%83%A33@oneclickvpnkeys
-hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443/?insecure=1&amp;obfs=salamander&amp;obfs-password=HysteriaHowdy&amp;sni=sni-here.com#%23%EF%B8%8F%E2%83%A365@oneclickvpnkeys
-hysteria2://NL2026hy@147.45.149.88:8443/?obfs=salamander&amp;obfs-password=SalamanderNL2026&amp;sni=nl.nobelchat.ru#%23%EF%B8%8F%E2%83%A36@oneclickvpnkeys
-hysteria2://vpNJEy@179.61.138.145:36264/?insecure=1&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;sni=de2.jey.cc.cd#%23%EF%B8%8F%E2%83%A331@oneclickvpnkeys
+hysteria2://42b71959b54440d0eabea97516ceacb7e0722c89ccf27539c1e6fb55a658c117@172.232.214.24:31443#%40tootffarangi%F0%9F%8D%93
+hysteria2://b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01@172.232.136.76:31443#%40tootffarangi%F0%9F%8D%93
