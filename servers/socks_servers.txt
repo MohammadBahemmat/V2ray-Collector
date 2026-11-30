@@ -1,3 +1,1 @@
-socks://123:123@8.217.208.190:3060#
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#
-socks://test123:test123@104.168.249.36:1080#
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%F0%9F%87%AA%F0%9F%87%AA%40Vpn_Click
