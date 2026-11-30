@@ -1,7 +1,5 @@
-socks://Og==@
-socks://Snp1ZmlKNjI6NzViUG9SY0I=@
-socks://VUJYaWNoMEs6VnZVQUZpMkU=@
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#kurdconfig
-socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY=@
-socks://dWZDb2JoeWR6NFdkOkpkRmxyWmhxSFA=@
-socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#kurdconfig
+socks://123:123@8.217.208.190:3060#
+socks://Og@157.90.113.23:9052#%40vpnbaz%20%E2%AD%90
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#
+socks://dTdmZWllajA6aXExODg0d3o@91.109.47.96:42000#%40flyv2ray
+socks://test123:test123@104.168.249.36:1080#
