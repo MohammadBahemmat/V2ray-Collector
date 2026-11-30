@@ -1,2 +1,2 @@
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg%3D%3D@ee-tal.pvdata.host:1080#@v2ray_confing33
-socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#%40V2ray_confiig
+socks://Og@157.90.113.23:9052#%40vpnbaz%20%E2%AD%90
+socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#%F0%9F%87%B9%F0%9F%87%AD%40FreakConfig
