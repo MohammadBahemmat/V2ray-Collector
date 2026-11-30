@@ -1,2 +1,1 @@
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@56.10.145.63:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#
 hysteria2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443/?insecure=1&amp;obfs=salamander&amp;obfs-password=c8827ab99e316c5bd414e21afa915ddf&amp;sni=www.bing.com#%40tootffarangi%F0%9F%8D%93
