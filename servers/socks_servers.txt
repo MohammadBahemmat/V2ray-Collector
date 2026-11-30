@@ -1,1 +1,7 @@
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#
+socks://Og==@
+socks://Snp1ZmlKNjI6NzViUG9SY0I=@
+socks://VUJYaWNoMEs6VnZVQUZpMkU=@
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#kurdconfig
+socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY=@
+socks://dWZDb2JoeWR6NFdkOkpkRmxyWmhxSFA=@
+socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#kurdconfig
