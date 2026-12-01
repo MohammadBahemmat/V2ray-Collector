@@ -1,3 +1,1 @@
-socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%40FarazV2ray%20
-socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#%40FarazV2ray%20
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%F0%9F%87%AA%F0%9F%87%AA%40Vpn_Click
