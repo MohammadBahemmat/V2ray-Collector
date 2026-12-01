@@ -1,1 +1,2 @@
-hysteria2://AIbXqmbagi8c_pPQF8UkyQRgAlGbk5aT@nemazu.grandserver8.ir:8445?security=tls&amp;obfs=salamander&amp;obfs-password=5wnhum8v8a5f8m9z&amp;insecure=0&amp;sni=donige.grandserver8.ir#%40V2ray_confiig
+hysteria2://o5g1rxb65bm1hdmd@lfk45ky1.zibayeman.com:50100?security=tls&amp;obfs=salamander&amp;alpn=h2%2Chttp%2F1.1%2Ch3&amp;obfs-password=v28grk70chuer3r0&amp;insecure=0&amp;sni=lfk45ky1.zibayeman.com#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20Toronto%20%7C%20%E2%8F%B1947ms%20%7C%20%E2%9A%A1663KB%2Fs%20%7C%20%40NamazVPN
+hysteria2://vpNJey@179.61.138.145:36264?security=tls&amp;insecure=0&amp;sni=de2.jey.cc.cd#%F0%9F%87%A9%F0%9F%87%AA235605%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
