@@ -1,2 +1,2 @@
-socks://Og@157.90.113.23:9052#%40vpnbaz%20%E2%AD%90
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%F0%9F%87%AA%F0%9F%87%AA%40Vpn_Click
+socks://45.194.33.12:30001#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20Hong%20Kong%20%7C%20%E2%8F%B12816ms%20%7C%20%E2%9A%A189KB%2Fs%20%7C%20%40NamazVPN
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%40FarazV2ray%20
