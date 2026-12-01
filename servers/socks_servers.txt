@@ -1,3 +1,2 @@
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#@v2ray_confing33
-socks://dTdmZWllajA6aXExODg0d3o@91.109.47.96:42000#
-socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#kurdconfig
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%40FarazV2ray%20
+socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#%40V2ray_confiig
