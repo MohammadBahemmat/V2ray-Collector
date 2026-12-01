@@ -1,2 +1,2 @@
-hysteria2://AIbXqmbagi8c_pPQF8UkyQRgAlGbk5aT@nemazu.grandserver8.ir:8445?security=tls&amp;obfs=salamander&amp;obfs-password=5wnhum8v8a5f8m9z&amp;insecure=0&amp;sni=donige.grandserver8.ir#kurdconfig
-hysteria2://alvin9999.com@quick.634570.xyz:34567?security=tls&amp;insecure=0&amp;sni=quick.634570.xyz#%F0%9F%87%AD%F0%9F%87%B0234950%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@50.7.196.235:8444?sni=apkaz-2.bosx.net#Channel%20%3A%20%40Daily_Configs
+hysteria2://alvin9999.com@quick.634570.xyz:34567?security=tls&amp;insecure=0&amp;sni=quick.634570.xyz#%F0%9F%87%AD%F0%9F%87%B0234951%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
