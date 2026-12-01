@@ -1,2 +1,1 @@
-socks5://BKE6uict:iPCfwOuw@109.66.135.179:62000#TH%20-%20zhuhai.uk
-socks5://kingstar123:kingstar123%2B%2B@23.230.200.250:62000#US%20-%20zhuhai.uk%2005
+socks5://157.90.113.23:9052#%F0%9F%90%8968@proxy_kafee
