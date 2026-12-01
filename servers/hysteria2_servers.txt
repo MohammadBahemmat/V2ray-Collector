@@ -1,1 +1,2 @@
-hysteria2://alvin9999.com@quick.634570.xyz:34567?security=tls&amp;insecure=0&amp;sni=quick.634570.xyz#%F0%9F%87%AD%F0%9F%87%B0234951%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40EXPRESSVPN_420
+hysteria2://alvin9999.com@quick.634570.xyz:34567?security=tls&amp;insecure=0&amp;sni=quick.634570.xyz#%F0%9F%87%AD%F0%9F%87%B0234950%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
