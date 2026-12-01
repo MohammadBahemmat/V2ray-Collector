@@ -1,1 +1,1 @@
-socks5://157.90.113.23:9052#%F0%9F%90%8968@oneclickvpnkeys
+socks5://157.90.113.23:9052#%F0%9F%90%8968@proxy_kafee
