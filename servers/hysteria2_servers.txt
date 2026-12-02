@@ -1,4 +1,1 @@
-hysteria2://7259cc2ebd655fcbe31fad663c4837359d509c6c21c5b58f37a7738239e3bae3@104.105.78.199:31443?security=tls&amp;insecure=0#%F0%9F%87%AE%F0%9F%87%B9236215%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://74bec046f0004aa5bc280ecc4ab50465@216.73.157.142:443?security=tls&amp;obfs=salamander&amp;obfs-password=qrl-03E8Q6JaUlAkOPHXQBwN&amp;insecure=0&amp;sni=216.73.157.142#%40appsooner%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%F0%9F%95%8A%EF%B8%8F
-hysteria2://f8f87f99e9b828f9312359debb1a8f6e0d326e08d59c0661774a1603b822d98e@172.238.255.24:31443?security=tls&amp;insecure=0#%F0%9F%87%B8%F0%9F%87%AA236214%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://fbc6b9d3-92fe-4937-9e73-5a9a75263a9c@152.234.218.196:443/?sni=media.embrofree.org#%F0%9F%87%AB%F0%9F%87%AE236307%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://vpNJey@179.61.138.145:36264?sni=de2.jey.cc.cd&amp;insecure=1&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey#@meliproxyy
