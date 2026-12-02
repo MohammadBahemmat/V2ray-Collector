@@ -1,2 +1,4 @@
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-hysteria2://lnka8ow0rcib39r1@185.94.180.102:8080?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=4cti8h1yscdte7jk&amp;insecure=0&amp;sni=204.10.192.224#@ICV2RAY
+hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40v2ray_phoenix
+hysteria2://7259cc2ebd655fcbe31fad663c4837359d509c6c21c5b58f37a7738239e3bae3@104.105.78.199:31443?security=tls&amp;insecure=0#%F0%9F%87%AE%F0%9F%87%B9236215%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://V2rayyngvpn@45.141.148.212:24081?security=tls&amp;obfs=salamander&amp;obfs-password=V2RayyNGvpn&amp;insecure=0&amp;pinSHA256=75ea66893ffc308e285d4ab765750a26d0cc91c8493fbf67eac1467d8f3e8717&amp;sni=Play.google.com#V2RayyNGvpn%20%F0%9F%87%B9%F0%9F%87%B7
+hysteria2://f8f87f99e9b828f9312359debb1a8f6e0d326e08d59c0661774a1603b822d98e@172.238.255.24:31443?security=tls&amp;insecure=0#%F0%9F%87%B8%F0%9F%87%AA236214%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
