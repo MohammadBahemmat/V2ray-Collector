@@ -1,6 +1,4 @@
-socks://Og==@
-socks://Snp1ZmlKNjI6NzViUG9SY0I=@
-socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#
-socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY=@
-socks://dXNlckxSZ0s6S3NQQXhaR24=@
-socks://dXdyZ2Zrd2c6MG12cnQ1amI=@
+socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%40FarazV2ray%20
+socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
+socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#kurdconfig
