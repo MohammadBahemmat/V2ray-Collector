@@ -1,3 +1,1 @@
-hysteria2://71c06fbb-13e5-432b-bcbb-51510c7a7934@5.230.174.171:4443?security=tls&amp;insecure=0&amp;sni=pukpukserver.cakecat.cc#%F0%9F%87%A9%F0%9F%87%AA235758%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?security=tls&amp;insecure=0&amp;sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA235796%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?security=tls&amp;insecure=0&amp;sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA235746%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40orangevpns_bot%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
