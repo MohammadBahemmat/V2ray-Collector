@@ -1,1 +1,1 @@
-tuic://e4514801-0d5a-42ba-869f-39bd605aef9e:caseSensitivePassword@example.net:443?sni=front.example.net
+tuic://2c01eae6-0b6a-11ee-a058-f23c91369f2d:2c01eae6-0b6a-11ee-a058-f23c91369f2d@104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net:443?congestion_control=bbr&amp;udp_relay_mode=native&amp;alpn=h3&amp;sni=104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net#@V2ray_Collector
