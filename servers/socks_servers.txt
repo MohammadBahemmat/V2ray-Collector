@@ -1,4 +1,1 @@
-socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%40FarazV2ray%20
-socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
-socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#kurdconfig
+socks://dTdmZWllajA6aXExODg0d3o@91.109.47.96:42000#%40config_Qavi
