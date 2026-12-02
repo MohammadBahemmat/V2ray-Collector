@@ -1,1 +1,2 @@
-socks://dTdmZWllajA6aXExODg0d3o@91.109.47.96:42000#%40config_Qavi
+socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#
+socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
