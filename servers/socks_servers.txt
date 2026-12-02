@@ -1,2 +1,1 @@
-socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#
-socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#
