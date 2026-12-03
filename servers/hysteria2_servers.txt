@@ -1,3 +1,2 @@
-hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@50.7.196.235:8444?sni=apkaz-2.bosx.net#Channel%20%3A%20%40Daily_Configs
-hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40EXPRESSVPN_420
-hysteria2://vpNJey@179.61.138.145:36264?sni=de2.jey.cc.cd&amp;insecure=1&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey#Channel%20%3A%20%40Daily_Configs
+hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@181.214.99.162:35000?security=tls&amp;obfs=salamander&amp;obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&amp;insecure=1&amp;sni=api.kermanshahi.org#
+hysteria2://lnka8ow0rcib39r1@185.94.180.102:8080?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=4cti8h1yscdte7jk&amp;insecure=0&amp;sni=204.10.192.224#
