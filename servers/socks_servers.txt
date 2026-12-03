@@ -1,5 +1,5 @@
-socks://Og==@
-socks://Snp1ZmlKNjI6NzViUG9SY0I=@
-socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY=@
-socks://dXNlckxSZ0s6S3NQQXhaR24=@
-socks://dXdyZ2Zrd2c6MG12cnQ1amI=@
+socks://Og@2.184.90.143:10809#%F0%9F%87%AE%F0%9F%87%B7236858%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#%40FarazV2ray%20
+socks://UXlWZG81a3M6bGNGYThkVEg@94.194.165.32:62000#%40FarazV2ray%20
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%40FarazV2ray%20
+socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
