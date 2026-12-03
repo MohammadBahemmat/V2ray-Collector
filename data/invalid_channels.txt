@@ -1,11 +1,10 @@
-Invalid Telegram Channels — 2026-12-03T19:17:31.521397+00:00
+Invalid Telegram Channels — 2026-12-03T19:33:57.906974+00:00
 
 zedbaz_vpn
-configv2rayng
+normanv2rayx
 maconnectt
 bisto4_service
 webshecan
-sylphnet
 jahan_vpn
 free_conf_iran
 freedomconfigg
@@ -13,7 +12,8 @@ v2rayi_net
 myvless
 akhbarforiir24
 ablnet7
-v2ray313
+alpha_v2rayip
 tootffarangi2
+iranping24
 vpnine1
 lonup_m
