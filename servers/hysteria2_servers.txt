@@ -1,1 +1,1 @@
-hysteria2://vpNJey@179.61.138.145:36264?sni=de2.jey.cc.cd&amp;insecure=1&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey#@Vpn_Click
+hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40v2ray_phoenix
