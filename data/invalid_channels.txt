@@ -1,4 +1,4 @@
-Invalid Telegram Channels — 2026-12-03T10:53:32.601652+00:00
+Invalid Telegram Channels — 2026-12-03T11:11:15.174949+00:00
 
 maconnectt
 bisto4_service
@@ -8,7 +8,6 @@ myvless
 akhbarforiir24
 ablnet7
 tootffarangi2
-mdvpnsec
 iranping24
 vpnine1
 lonup_m
