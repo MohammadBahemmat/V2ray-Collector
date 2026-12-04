@@ -1,6 +1,4 @@
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?security=tls&amp;insecure=0&amp;sni=171.22.183.158#%40vasl_bashim
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?security=tls&amp;insecure=0&amp;sni=mother-earth.fyi#%40vasl_bashim
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?security=tls&amp;insecure=0&amp;sni=mother-earth.fyi#%40vasl_bashim
-hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?sni=sni-here.com%23&amp;obfs=salamander&amp;obfs-password=HysteriaHowdy&amp;insecure=1#%F0%9F%87%B3%F0%9F%87%B1237169%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-hysteria2://fbc6b9d3-92fe-4937-9e73-5a9a75263a9c@152.234.218.196:443?security=tls&amp;insecure=0&amp;sni=media.embrofree.org#%40vasl_bashim
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?security=tls&amp;insecure=0&amp;sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1237195%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?security=tls&amp;insecure=0&amp;sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA237196%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@181.214.99.162:35000?security=tls&amp;obfs=salamander&amp;obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&amp;insecure=1&amp;sni=api.kermanshahi.org#
+hysteria2://lnka8ow0rcib39r1@185.94.180.102:8080?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=4cti8h1yscdte7jk&amp;insecure=0&amp;sni=204.10.192.224#
