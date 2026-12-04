@@ -1,1 +1,2 @@
-hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40orangevpns_bot%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337/?insecure=1&amp;sni=off#%F0%9F%9B%9C33@oneclickvpnkeys
+hysteria2://b84969fc-0d7d-428e-ac67-68feccfa2559@92.242.165.141:8443/?sni=speedtestmark.com#%F0%9F%9B%9C39@oneclickvpnkeys
