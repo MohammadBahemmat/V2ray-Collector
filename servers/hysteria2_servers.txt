@@ -1,1 +1,1 @@
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?security=tls&amp;obfs=salamander&amp;obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&amp;insecure=0&amp;sni=nas.aizhzo.com#%40ConfigV2RayNG%20%F0%9F%87%AD%F0%9F%87%B0
+hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?sni=szqbx-ru-77dc.my-fade.cloud&amp;insecure=1&amp;allowInsecure=1#%F0%9F%87%B3%F0%9F%87%B1%20%40freedom_iran_npv%20%2864%29
