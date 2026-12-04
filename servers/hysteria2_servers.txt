@@ -1,1 +1,3 @@
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.23.242:443?sni=se-reserv.alderfield.apruxdomain.xyz#@canfingV2rayNG
+hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40orangevpns_bot%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
+hysteria2://mGNjLC25Ma@api.live-weather.cloud:42672?security=tls&amp;obfs=salamander&amp;obfs-password=01f5c8f2d10e8cc359a207b56f88295abc59ee0250257b73b4491e6bafaa570c&amp;fastopen=0#%F0%9F%87%A9%F0%9F%87%AA237408%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?security=tls&amp;obfs=salamander&amp;obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&amp;insecure=0&amp;sni=49.12.106.247#%F0%9F%87%A9%F0%9F%87%AA237391%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
