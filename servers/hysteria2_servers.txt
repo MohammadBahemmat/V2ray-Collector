@@ -1,3 +1,1 @@
-hysteria2://V2rayyngvpn@45.141.148.212:24081?security=tls&amp;obfs=salamander&amp;obfs-password=V2RayyNGvpn&amp;insecure=0&amp;pinSHA256=75ea66893ffc308e285d4ab765750a26d0cc91c8493fbf67eac1467d8f3e8717&amp;sni=Play.google.com#V2RayyNGvpn%20%F0%9F%87%B9%F0%9F%87%B7
-hysteria2://uGybQ1ZDqdqxlDRtFRQgC2S9aPgQ5JHH@vip.black-tuunel.shop:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&amp;sni=vip.black-tuunel.shop&amp;obfs=salamander&amp;obfs-password=5P1G9AdY6Jx8giZJCuS4w_gV#@GozargahAzad|
-hysteria2://uGybQ1ZDqdqxlDRtFRQgC2S9aPgQ5JHH@vip.black-tuunel.shop:443?sni=vip.black-tuunel.shop&amp;obfs=salamander&amp;obfs-password=5P1G9AdY6Jx8giZJCuS4w_gV#%E2%9A%A1%40BaleNet%20%7C%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F
+hysteria2://vPNJey@#%F0%9F%8C%8D237531%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
