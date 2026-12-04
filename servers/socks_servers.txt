@@ -1,3 +1,2 @@
-socks://Og@185.180.131.192:9999#%F0%9F%A6%A8%20%5B33%5D%20%40Taziyanteam
-socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#%40FarazV2ray%20
-socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
+socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#%40FarazV2ray%20
+socks://UXlWZG81a3M6bGNGYThkVEg@94.194.165.32:62000#%40FarazV2ray%20
