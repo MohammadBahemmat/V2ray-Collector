@@ -1,1 +1,4 @@
-socks://103.239.201.50:58765#%F0%9F%87%B5%F0%9F%87%AD%20Philippines%20San%20Juan%20City%20%7C%20%E2%8F%B13216ms%20%7C%20%E2%9A%A1144KB%2Fs%20%7C%20%40NamazVPN
+socks://Og@185.180.131.192:9999#%40v2rayargon
+socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#
+socks://UXlWZG81a3M6bGNGYThkVEg@94.194.165.32:62000#%40FarazV2ray%20
+socks://bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg@ee-tal.pvdata.host:1080#kurdconfig
