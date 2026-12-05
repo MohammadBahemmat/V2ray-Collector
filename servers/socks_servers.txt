@@ -1,5 +1,1 @@
-socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#@meliproxyy
-socks://UXlWZG81a3M6bGNGYThkVEg@94.194.165.131:62000#@meliproxyy
-socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.30:62000#@meliproxyy
-socks://dXNlckxSZ0s6S3NQQXhaR24@94.194.166.52:42000#@meliproxyy
-socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#@meliproxyy
+socks://REp5MVQwZHQ6c1puRDhHVHo@144.225.47.106:42000#
