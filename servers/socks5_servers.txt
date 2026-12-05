@@ -1,2 +1,1 @@
-socks5://userLjVB:Ks4Iab43@82.47.152.151:42000#TH%20-%20zhuhai.uk
-socks5://userZIsE:KsLwF8uu@82.47.153.33:42000#TH%20-%20zhuhai.uk%2002
+socks5://admin:admin@47.242.19.215:8899
