@@ -1,1 +1,4 @@
-hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?security=tls&amp;obfs=salamander&amp;obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&amp;insecure=0&amp;sni=49.12.106.247#Channel%20%3A%20%40proxy_kafee%20
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443/?insecure=1&amp;sni=vpn-hk-004.fastervpn.world#%F0%9F%87%AD%F0%9F%87%B0238268%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://YlijfGmWucFyK7CWFSvhzNw9@103.246.219.152:443/?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC238272%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444/?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8238269%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?security=tls&amp;insecure=1#%F0%9F%87%AF%F0%9F%87%B5238246%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
