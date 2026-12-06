@@ -1,8 +1,2 @@
-socks://Og==@
 socks://REp5MVQwZHQ6c1puRDhHVHo@144.225.47.106:42000#
-socks://Snp1ZmlKNjI6NzViUG9SY0I=@
-socks://UXlWZG81a3M6bGNGYThkVEg=@
-socks://VUJYaWNoMEs6VnZVQUZpMkU=@
-socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY=@
-socks://dXNlckxSZ0s6S3NQQXhaR24=@
-socks://dXdyZ2Zrd2c6MG12cnQ1amI=@
+socks://VUJYaWNoMEs6VnZVQUZpMkU%3D@72.57.228.30:62000#%40Rxv2ray
