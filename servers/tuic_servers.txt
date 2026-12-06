@@ -1,3 +1,4 @@
 tuic://2c01eae6-0b6a-11ee-a058-f23c91369f2d:2c01eae6-0b6a-11ee-a058-f23c91369f2d@104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net:443?congestion_control=bbr&amp;udp_relay_mode=native&amp;alpn=h3&amp;sni=104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net#@V2ray_Collector
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?security=tls&amp;sni=quick2.634570.xyz&amp;alpn=h3#@V2ray_Collector
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?security=tls&amp;sni=quick2.634570.xyz&amp;insecure=0&amp;alpn=h3#@V2ray_Collector
 tuic://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9:8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@07579ade-tpneo0-u5ip77-duku.sj.gotochinatown.net:443?congestion_control=bbr&amp;udp_relay_mode=native&amp;alpn=h3&amp;sni=07579ade-tpneo0-u5ip77-duku.sj.gotochinatown.net#@V2ray_Collector
