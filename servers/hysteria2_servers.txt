@@ -1,3 +1,1 @@
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-hysteria2://ai8f50xzr51p6qwn@itxa1poj.zibayeman.com:31229?security=tls&amp;obfs=salamander&amp;alpn=h2%2Chttp%2F1.1%2Ch3&amp;obfs-password=3o2w8n0teyh0syjs&amp;insecure=0&amp;sni=itxa1poj.zibayeman.com#@ICV2RAY
-hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?security=tls&amp;obfs=salamander&amp;obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&amp;insecure=0&amp;sni=49.12.106.247#@
+hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444/?insecure=1&amp;sni=www.lovelive-anime.jp#%F0%9F%87%BA%F0%9F%87%B8238804%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
