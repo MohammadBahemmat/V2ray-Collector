@@ -1,1 +1,1 @@
-socks5://admin:admin@47.242.19.215:8899
+socks5://@Enkelte_notif:@Notif_Chat@205.198.66.189:2470
