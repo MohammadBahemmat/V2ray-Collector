@@ -1,1 +1,2 @@
-socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#
+socks://Og@2.184.90.143:10809#
+socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
