@@ -1,2 +1,2 @@
-socks://Og@2.184.90.143:10809#%40ConfigV2RayNG
 socks://REp5MVQwZHQ6c1puRDhHVHo@144.225.47.106:42000#
+socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
