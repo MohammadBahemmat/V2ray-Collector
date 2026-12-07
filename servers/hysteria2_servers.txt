@@ -1,16 +1,1 @@
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443/?insecure=1&amp;sni=fi.alderfield.apruxdomain.xyz#%F0%9F%9A%B962@oneclickvpnkeys
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.3.221.167:443/?sni=de-reserv.alderfield.apruxdomain.xyz#%F0%9F%9A%B937@oneclickvpnkeys
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@201.58.182.202:443/?sni=nl.alderfield.apruxdomain.xyz#%F0%9F%9A%B99@oneclickvpnkeys
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443/?sni=fi.alderfield.apruxdomain.xyz#%F0%9F%9A%B973@oneclickvpnkeys
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443/?insecure=1&amp;sni=se-reserv.alderfield.apruxdomain.xyz#%F0%9F%9A%B966@oneclickvpnkeys
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443/?insecure=1&amp;sni=se.alderfield.apruxdomain.xyz#%F0%9F%9A%B969@oneclickvpnkeys
-hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444/?insecure=1&amp;sni=www.lovelive-anime.jp#%F0%9F%9A%B9100@oneclickvpnkeys
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443/?insecure=1&amp;sni=vpn-hk-004.fastervpn.world#%E2%9C%8596@oneclickvpnkeys
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443/?insecure=1&amp;sni=vpn-fr-001.fastervpn.world#%F0%9F%9A%B915@oneclickvpnkeys
-hysteria2://YlijfGmWucFyK7CWFSvhzNw9@103.246.219.152:443/?sni=sky1.tw.fastline0927.com#%E2%9C%85100@oneclickvpnkeys
-hysteria2://capadm402393c2%3AnAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8444/?insecure=1&amp;obfs=salamander&amp;obfs-password=rmPifBmgj3g17UcS&amp;sni=vpn.local#%E2%9C%854@oneclickvpnkeys
-hysteria2://capadm541bb988%3A9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8444/?insecure=1&amp;obfs=salamander&amp;obfs-password=lBMApke34h6s7Lsb&amp;sni=vpn.local#%E2%9C%8511@oneclickvpnkeys
-hysteria2://capadma26f24cf%3AFJh3guz0LQX3EXu2KugIilZh@51.77.217.70:8444/?insecure=1&amp;obfs=salamander&amp;obfs-password=4ZK10qYjPHLxpNwQ&amp;sni=vpn.local#%E2%9C%858@oneclickvpnkeys
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443/?sni=dc1.evilnet.lat#%F0%9F%9A%B911@oneclickvpnkeys
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::6]:22000/?insecure=1&amp;sni=www.microsoft.com#%E2%9C%8562@oneclickvpnkeys
-hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444/?sni=vps.wannian.fun#%E2%9C%8597@oneclickvpnkeys
+hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
