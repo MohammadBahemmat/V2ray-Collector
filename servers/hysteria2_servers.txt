@@ -1,5 +1,4 @@
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&amp;security=tls#%F0%9F%87%A8%F0%9F%87%A6%20%40freedom_iran_npv%20%2821%29
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ex.physics.rest:443?alpn=h3&amp;fp=firefox&amp;sni=ex.physics.rest#%F0%9F%87%B3%F0%9F%87%B4%20%40freedom_iran_npv%20%2821%29
-hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@31.59.157.71:443/?sni=backup.medic-ml.ru#
-hysteria2://mcfnc10qzs0jt5g5@mahan.drag0n.ir:29571?sni=mahan.drag0n.ir&amp;insecure=1&amp;ech=AGL%2BDQBeAAAgACBq70YxmbmCPzMreKXVCRMdGRu89eJldnb58ui1xmfOIQAkAAEAAQABAAIAAQADAAIAAQACAAIAAgADAAMAAQADAAIAAwADAA9tYWhhbi5kcmFnMG4uaXIAAA%3D%3D&amp;obfs=salamander&amp;obfs-password=yrv38qwan34ik795#%F0%9F%87%B8%F0%9F%87%AA239186%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?security=tls&amp;obfs=salamander&amp;obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&amp;insecure=0&amp;sni=49.12.106.247#%40Rxv2ray
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?security=tls&amp;insecure=0&amp;sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA239136%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7@150.251.142.35:8443/?sni=speedtestmark.com#%F0%9F%87%B3%F0%9F%87%B1239084%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@31.59.157.71:443/?sni=backup.medic-ml.ru#%F0%9F%87%B3%F0%9F%87%B1239093%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@78.17.215.224:443/?sni=ecg.medic-ml.ru#%F0%9F%87%A9%F0%9F%87%AA239088%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
