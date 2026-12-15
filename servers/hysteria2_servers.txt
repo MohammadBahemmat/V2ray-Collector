@@ -1,3 +1,1 @@
-hysteria2://1028c3c4285a.ba256f2ad3bf32bb@201.24.112.77:500?security=tls&amp;obfs=salamander&amp;obfs-password=03746726cde807abcdd8a9ec7865afab&amp;insecure=0&amp;sni=hy2.milyvpn.com#%20%40VConfing
 hysteria2://3eb28e94-7137-4597-9cc1-e54481ca1f52@45.133.210.40:443/?sni=hys25.aidating.am#%F0%9F%87%B3%F0%9F%87%B1244608%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://3ixaw517cxml1y9v@credit.last-man-app.tokenized.name:31506?insecure=1&obfs=salamander&obfs-password=dk2hvmwv6shbvzji&sni=credit.last-man-app.tokenized.name#DE%20HY2-01%20%7C%20free-nodes
