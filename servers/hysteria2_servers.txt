@@ -1,1 +1,1 @@
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&amp;obfs=salamander&amp;obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20Hong%20Kong%20%7C%20%E2%8F%B11601ms%20%7C%20%E2%9A%A1375KB%2Fs%20%7C%20%40NamazVPN
+hysteria2://t2lvBYjIC4MotWkAiOwURbQKd25rtE3O@hhhhh.apruxdomain.lol:443/?obfs=salamander&amp;obfs-password=qtcRpbf5MPDoZwa2cjpDv5c3&amp;sni=hhhhh.apruxdomain.lol#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20Frankfurt%20am%20Main%20%7C%20%E2%8F%B1743ms%20%7C%20%E2%9A%A1121KB%2Fs%20%7C%20%40NamazVPN
