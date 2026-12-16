@@ -1,3 +1,4 @@
-hysteria2://3eb28e94-7137-4597-9cc1-e54481ca1f52@45.133.210.40:443/?sni=hys25.aidating.am#%F0%9F%93%A463@oneclickvpnkeys
-hysteria2://a0ad32ccb9d0806d4b7bef32205862cf@5.83.134.143:2736?security=tls&amp;obfs=salamander&amp;obfs-password=8cf84c03bcc08834a3a2915a&amp;insecure=0&amp;pinSHA256=73d7e3dabef17aa8577861810c0e6522aaa91a0a829a9b9aaada5f3dd6a6fcc1&amp;sni=forzafootball.com#@𝐒𝐞𝐫𝐯𝐞𝐫𝐆𝐨𝐝2
-hysteria2://t2lvBYjIC4MotWkAiOwURbQKd25rtE3O@hhhhh.apruxdomain.lol:443/?obfs=salamander&amp;obfs-password=qtcRpbf5MPDoZwa2cjpDv5c3&amp;sni=hhhhh.apruxdomain.lol#%F0%9F%93%A441@oneclickvpnkeys
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=off#hamedvpns%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=css.rbxcdn.com#hamedvpns%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=google.com#hamedvpns%3A%3A%F0%9F%87%B9%F0%9F%87%BC
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1#hamedvpns%3A%3A%F0%9F%87%B9%F0%9F%87%BC
