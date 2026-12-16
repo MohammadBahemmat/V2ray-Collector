@@ -1,2 +1,1 @@
-hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=jf1hn2edhv06cp6p&amp;insecure=0&amp;sni=us.accuratenetworkchecker.ir#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
+hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444/?insecure=1&amp;sni=www.lovelive-anime.jp#%F0%9F%9A%B9100@v2ray_configs_pools
