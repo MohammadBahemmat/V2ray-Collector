@@ -1,6 +1,1 @@
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443/?insecure=1&amp;sni=www.godotengine.org#%E2%9D%87%EF%B8%8F97@oneclickvpnkeys
-hysteria2://3eb28e94-7137-4597-9cc1-e54481ca1f52@45.133.210.40:443/?sni=hys25.aidating.am#%F0%9F%93%A463@oneclickvpnkeys
-hysteria2://956be5ef-acf8-4597-8277-f503293df5be@189.74.114.170:54183/?sni=api.willowferry.top#%F0%9F%93%A411@oneclickvpnkeys
-hysteria2://ce72a1ed-d74d-4e2c-9114-9633760a18a8@189.74.114.201:54183/?sni=api.willowferry.top#%F0%9F%93%A42@oneclickvpnkeys
-hysteria2://t2lvBYjIC4MotWkAiOwURbQKd25rtE3O@hhhhh.apruxdomain.lol:443/?obfs=salamander&amp;obfs-password=qtcRpbf5MPDoZwa2cjpDv5c3&amp;sni=hhhhh.apruxdomain.lol#%F0%9F%93%A441@oneclickvpnkeys
-hysteria2://vPNjEy@179.61.138.145:36264/?insecure=1&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;sni=de2.jey.cc.cd#%E2%9D%87%EF%B8%8F2@oneclickvpnkeys
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&amp;fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20%40freedom_iran_npv%20%2825%29
