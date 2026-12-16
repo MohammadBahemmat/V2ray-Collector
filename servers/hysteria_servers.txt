@@ -1,1 +1,1 @@
-hysteria://198.200.57.142:22335?alpn=h3&amp;auth_str=github.com%2FAlvin9999-newpac%2Ffanqiang&amp;downmbps=55&amp;obfsParam=&amp;insecure=1&amp;peer=bing.com&amp;upmbps=11&amp;udp=true#%F0%9F%87%BA%F0%9F%87%B8US_1%7C1.0MB%2Fs%7CGPT%E2%81%BA%7CYT-CN%7CNF%7C1%25
+hysteria://62.210.70.191:24667?alpn=h3&amp;auth=dongtaiwang.com&amp;downmbps=55
