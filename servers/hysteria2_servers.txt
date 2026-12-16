@@ -1,6 +1,1 @@
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443/?insecure=1&amp;sni=www.godotengine.org#%E2%9D%87%EF%B8%8F97@oneclickvpnkeys
-hysteria2://3eb28e94-7137-4597-9cc1-e54481ca1f52@45.133.210.40:443/?sni=hys25.aidating.am#%F0%9F%93%A463@oneclickvpnkeys
-hysteria2://956be5ef-acf8-4597-8277-f503293df5be@189.74.114.170:54183/?sni=api.willowferry.top#%F0%9F%93%A411@oneclickvpnkeys
-hysteria2://ce72a1ed-d74d-4e2c-9114-9633760a18a8@189.74.114.201:54183/?sni=api.willowferry.top#%F0%9F%93%A42@oneclickvpnkeys
-hysteria2://t2lvBYjIC4MotWkAiOwURbQKd25rtE3O@hhhhh.apruxdomain.lol:443/?obfs=salamander&amp;obfs-password=qtcRpbf5MPDoZwa2cjpDv5c3&amp;sni=hhhhh.apruxdomain.lol#%F0%9F%93%A441@oneclickvpnkeys
-hysteria2://vPNjEy@179.61.138.145:36264/?insecure=1&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;sni=de2.jey.cc.cd#%E2%9D%87%EF%B8%8F2@oneclickvpnkeys
+hysteria2://a0ad32ccb9d0806d4b7bef32205862cf@5.83.134.143:2736?security=tls&amp;obfs=salamander&amp;obfs-password=8cf84c03bcc08834a3a2915a&amp;insecure=0&amp;pinSHA256=73d7e3dabef17aa8577861810c0e6522aaa91a0a829a9b9aaada5f3dd6a6fcc1&amp;sni=forzafootball.com#@𝐒𝐞𝐫𝐯𝐞𝐫𝐆𝐨𝐝2
