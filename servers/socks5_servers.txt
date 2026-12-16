@@ -1,12 +1,2 @@
-socks5://5.255.113.177:1080
-socks5://51.159.222.74:1080
-socks5://JzufiJ62:75bPoRcB@216.132.114.27:62000
-socks5://UBXich0K:VvUAFi2E@72.57.228.30:62000
-socks5://UBXich0K:VvUAFi2E@72.57.228.87:62000
-socks5://gebHTLF6:APJ7RmY9@202.155.99.212:62000
-socks5://paZFN3JA:EGJDy5Kg@103.248.150.50:42000
-socks5://route164JIa2CBPxfy:VAwyJQX0iKMJiyCw5UVK9wGH@103.14.164.202:42000
-socks5://tB4vN7qP:J5rM2xL9@103.248.150.238:42000
-socks5://ufCobhydz4Wd:JdFlrZhqHP@69.16.157.244:1080
-socks5://uqywawrz:tta09q3b@23.230.200.136:62000
-socks5://usereb7d:c0a34a@66.80.2.252:62000
+socks5://45.61.188.134:44499#%E2%9D%87%EF%B8%8F72@oneclickvpnkeys
+socks5://ufCobhydz4Wd:JdFlrZhqHP@69.16.157.244:1080#%E2%9D%87%EF%B8%8F32@oneclickvpnkeys
