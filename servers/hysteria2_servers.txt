@@ -1,14 +1,1 @@
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0&amp;sni=91.211.27.231#@V2ray_Collector
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&amp;sni=91.211.27.231#@V2ray_Collector
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&amp;fp=firefox#@V2ray_Collector
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?sni=fr3.umarketvpn.pro&amp;fp=firefox#@V2ray_Collector
-hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com&amp;fp=firefox#@V2ray_Collector
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi&amp;auth=900c8c92-1979-4c7c-8f2f-63e87d53d8fe#@V2ray_Collector
-hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?sni=jp.fuxe-source.top#@V2ray_Collector
-hysteria2://FuxeHy2_2026Pass@oracle.fuxe-source.top:443?sni=oracle.fuxe-source.top#@V2ray_Collector
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat#@V2ray_Collector
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#@V2ray_Collector
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?allow_insecure=1&amp;path=%2F&amp;security=tls&amp;sni=promo.betust.net#@V2ray_Collector
-hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#@V2ray_Collector
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#@V2ray_Collector
-hysteria2://soM4GeOJnZMXlIOfG55Bh6aD@89.167.10.109:50010/?fm=%7B%22udp%22%3A%5B%7B%22settings%22%3A%7B%22password%22%3A%225d66546bf162f43a60ee9f425e6a3173%22%7D%2C%22type%22%3A%22salamander%22%7D%5D%7D&amp;insecure=1&amp;obfs=salamander&amp;obfs-password=5d66546bf162f43a60ee9f425e6a3173&amp;pinSHA256=ec57439177eebd2af9fe3e22d40415fc2f547ee3afd2e739ab4f85caaab3097e&amp;security=tls#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20Gunzenhausen%20%7C%20%E2%8F%B1398ms%20%7C%20%E2%9A%A11.5MB%2Fs%20%7C%20%40NamazVPN
+hysteria2://soM4GeOJnZMXlIOfG55Bh6aD@89.167.10.109:50010/?fm=%7B%22udp%22%3A%5B%7B%22settings%22%3A%7B%22password%22%3A%225d66546bf162f43a60ee9f425e6a3173%22%7D%2C%22type%22%3A%22salamander%22%7D%5D%7D&amp;insecure=1&amp;obfs=salamander&amp;obfs-password=5d66546bf162f43a60ee9f425e6a3173&amp;pinSHA256=ec57439177eebd2af9fe3e22d40415fc2f547ee3afd2e739ab4f85caaab3097e&amp;security=tls#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8D%A6
