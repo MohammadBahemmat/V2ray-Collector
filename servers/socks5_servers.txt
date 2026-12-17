@@ -1,1 +1,6 @@
-socks5://200.125.44.242:1080#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%BEUY-1
+socks5://6666:6666@8.210.157.145:6666#HK%20-%20zhuhai.uk
+socks5://DJy1T0dt:sZnD8GTz@144.225.47.68:42000#MX%20-%20zhuhai.uk
+socks5://q0LB0jjF:zku3Z7LD@151.246.90.253:42000#TH%20-%20zhuhai.uk%2003
+socks5://rnt2L4XO:KT5hiU8o@104.234.70.82:42000#TH%20-%20zhuhai.uk
+socks5://user2523:Ksnervw2@87.81.70.239:42000#TH%20-%20zhuhai.uk%2002
+socks5://userMGEj:KsySvCAP@82.47.154.48:42000#TH%20-%20zhuhai.uk%2004
