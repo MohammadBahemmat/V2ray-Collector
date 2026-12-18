@@ -1,5 +1,2 @@
-socks://Snp1ZmlKNjI6NzViUG9SY0I=@
-socks://VUJYaWNoMEs6VnZVQUZpMkU=@
-socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
-socks://dWZDb2JoeWR6NFdkOkpkRmxyWmhxSFA=@
-socks://dXNlckxSZ0s6S3NQQXhaR24=@
+socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#kurdconfig
+socks://dXNlckxSZ0s6S3NQQXhaR24@94.194.166.52:42000#kurdconfig
