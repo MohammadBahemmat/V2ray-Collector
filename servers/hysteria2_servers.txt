@@ -1,2 +1,2 @@
-hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#@canfingV2rayNG
-hysteria2://nugyyys07r3jmobg@dehs5rob.easyiran.org:49279?alpn=h2%2Chttp%2F1.1%2Ch3&amp;fp=chrome&amp;obfs=salamander&amp;obfs-password=uc2o7jf2x4v7ftp7&amp;security=tls&amp;sni=dehs5rob.easyiran.org#%F0%9F%87%BA%F0%9F%87%B8245999%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=jf1hn2edhv06cp6p&amp;insecure=0&amp;sni=us.accuratenetworkchecker.ir#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
+hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
