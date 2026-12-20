@@ -1,3 +1,1 @@
-hysteria2://V2RayyNGvpn@216.9.224.107:20312?security=tls&amp;obfs=salamander&amp;obfs-password=V2RayyNGvpn&amp;insecure=0&amp;pinSHA256=9af25ef0a97a4a01382a31dd8300f116029f955faaa7237326082d68a2e482e0&amp;sni=www.wordreference.com#%F0%9F%87%BA%F0%9F%87%B8%20V2RayyNGvpn%20%F0%9F%87%BA%F0%9F%87%B8
-hysteria2://V2RayyNGvpn@45.141.148.212:24081?security=tls&amp;obfs=salamander&amp;obfs-password=V2RayyNGvpn&amp;insecure=0&amp;pinSHA256=75ea66893ffc308e285d4ab765750a26d0cc91c8493fbf67eac1467d8f3e8717&amp;sni=Play.google.com#V2RayyNGvpn%20%F0%9F%87%B9%F0%9F%87%B7
-hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443/?obfs=salamander&amp;obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%A7%AD39@oneclickvpnkeys
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&amp;path=%2f&amp;allow_insecure=1#%F0%9F%87%A9%F0%9F%87%AA%20%40freedom_iran_npv%20%2821%29
