@@ -1,1 +1,8 @@
+hysteria://137.175.82.41:25671?alpn=h3&amp;auth=dongtaiwang.com&amp;downmbps=55
+hysteria://137.175.82.41:25672?alpn=h3&amp;auth=dongtaiwang.com&amp;downmbps=55
+hysteria://137.175.82.41:25673?alpn=h3&amp;auth=dongtaiwang.com&amp;downmbps=55
+hysteria://137.175.82.41:25674?alpn=h3&amp;auth=dongtaiwang.com&amp;downmbps=20
+hysteria://137.175.82.41:45678?alpn=h3&amp;auth=dongtaiwang.com&amp;downmbps=55
+hysteria://204.202.24.20:35678?alpn=h3&amp;auth=dongtaiwang.com&amp;downmbps=100&amp;insecure=1&amp;upmbps=100&amp;x_toolall-mihomo=true&amp;protocol=udp&amp;udp=true#%F0%9F%87%BA%F0%9F%87%B8%20%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%3Adafei.de%20%E7%BE%8E%E5%9B%BD%2011
 hysteria://62.210.70.191:24667?alpn=h3&amp;auth=dongtaiwang.com&amp;downmbps=55
+hysteria://62.210.70.191:24667?alpn=h3&amp;auth=dongtaiwang.com&amp;downmbps=55&amp;protocol=udp&amp;insecure=1&amp;upmbps=11&amp;x_toolall-mihomo=true&amp;udp=true#%F0%9F%87%AB%F0%9F%87%B7%20%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%3Adafei.de%20%E6%B3%95%E5%9B%BD%2001
