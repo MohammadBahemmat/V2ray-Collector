@@ -1,8 +1,2 @@
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158&amp;path=%2f#11_Telegram@PAYAM_NSI
-hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?sni=www.bing.com%2ckr&amp;path=%2f&amp;allow_insecure=1#10_Telegram@PAYAM_NSI
-hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?sni=off&amp;path=%2f&amp;allow_insecure=1#9_Telegram@PAYAM_NSI
-hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&amp;security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=eqzkfwjlso4xl4dn&amp;insecure=0&amp;sni=dl.shayanshopsoftnew.ir#@GozargahAzad|
-hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=eqzkfwjlso4xl4dn&amp;insecure=0&amp;sni=dl.shayanshopsoftnew.ir#%20%E2%9A%9C%EF%B8%8F%F0%9D%97%9D%F0%9D%97%BC%F0%9D%97%B6%F0%9D%97%BB%20%E2%9E%A0%5BTelegram%3Atik7net_vpn%5D
-hysteria2://dongtaiwang.com@142.249.37.90:44356/?sni=hy2.561891.xyz#12_Telegram@PAYAM_NSI
-hysteria2://vpNJEY@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=1&amp;sni=de2.jey.cc.cd#7_Telegram@PAYAM_NSI
-hysteria2://vpNJEY@[2a0f:5707:aaf1:11a6::1]:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=1&amp;sni=de2.jey.cc.cd#8_Telegram@PAYAM_NSI
+hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=eqzkfwjlso4xl4dn&amp;insecure=0&amp;sni=dl.shayanshopsoftnew.ir#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%92%A3
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&amp;path=%2f&amp;allow_insecure=1#%F0%9F%87%A9%F0%9F%87%AA%20%40freedom_iran_npv%20%2821%29
