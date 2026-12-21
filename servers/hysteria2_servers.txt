@@ -1,2 +1,1 @@
-hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443/?obfs=salamander&amp;obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%A7%AD39@oneclickvpnkeys
-hysteria2://vpNJEY@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40ConfigV2RayNG
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?security=tls&amp;obfs=salamander&amp;obfs-password=b42d90fa667942aebc734d60&amp;insecure=0&amp;sni=hy2-au2.whuiy.xyz#%40ConfigV2RayNG
