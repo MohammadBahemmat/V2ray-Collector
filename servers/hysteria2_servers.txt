@@ -1,1 +1,2 @@
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&amp;path=%2f&amp;allow_insecure=1#%F0%9F%87%A9%F0%9F%87%AA%20%40freedom_iran_npv%20%2821%29
+hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443/?obfs=salamander&amp;obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%A7%AD39@oneclickvpnkeys
+hysteria2://vpNJEY@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40ConfigV2RayNG
