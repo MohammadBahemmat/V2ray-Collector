@@ -1,3 +1,3 @@
-hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=eqzkfwjlso4xl4dn&amp;insecure=0&amp;sni=dl.shayanshopsoftnew.ir#@
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443/?obfs=salamander&amp;obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%A7%AD39@oneclickvpnkeys
+hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?obfs=salamander&amp;obfs-password=eqzkfwjlso4xl4dn&amp;sni=dl.shayanshopsoftnew.ir#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:58h55y2
+hysteria2://vpNJEY@179.61.138.145:36264?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;sni=de2.jey.cc.cd#@GozargahAzad|
+hysteria2://vpNJEY@179.61.138.145:36264?obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;sni=de2.jey.cc.cd#%2540Migekeh-%2540EstekhrajConfigbot-%20Code:759udbu
