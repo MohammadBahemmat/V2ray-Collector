@@ -1,2 +1,1 @@
-hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=eqzkfwjlso4xl4dn&amp;insecure=0&amp;sni=dl.shayanshopsoftnew.ir#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8D%AA
-hysteria2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?insecure=1#
+hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=eqzkfwjlso4xl4dn&amp;insecure=0&amp;sni=dl.shayanshopsoftnew.ir#%40filembad
