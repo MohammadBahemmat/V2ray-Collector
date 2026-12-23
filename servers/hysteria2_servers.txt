@@ -1,2 +1,1 @@
-hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@217.60.149.150:443?insecure=1&amp;sni=in-hy2.static-s3.org#
-hysteria2://vpndanger%3A59ee6ab760279ff438cfd8b97a18b31a@45.38.19.76:8443?security=tls&amp;obfs=salamander&amp;obfs-password=4c4140ccb4e89dafc64f531869838f1c&amp;insecure=1&amp;pinSHA256=78FC93B57087F5CC23822A9384767C3D9A23AD70EEDAD79151EC17E927D259BA&amp;sni=dl.google.com#
+hysteria2://cust-2530ca%3A5b02ea2d0959655af5e1f595aed341af@193.24.105.201:10444?security=tls&amp;obfs=salamander&amp;obfs-password=fe48bbe32a51b1d698dcd26fda33dcb3&amp;insecure=1&amp;pinSHA256=376EAEA6F59E23B865CC8A139600144A380B79CD6D1E0914F416EE481C14F0CE&amp;sni=dl.google.com#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%A7%81
