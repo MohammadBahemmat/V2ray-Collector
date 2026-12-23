@@ -1,1 +1,1 @@
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&amp;path=%2f&amp;allow_insecure=1#%F0%9F%87%B8%F0%9F%87%AC%20%40freedom_iran_npv%20%2842%29
+hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@84.38.185.57:36117?security=tls&amp;obfs=salamander&amp;obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d&amp;insecure=1&amp;allowInsecure=1&amp;sni=us3.lumacache.com#%40orangevpns_bot%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
