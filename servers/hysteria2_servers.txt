@@ -1,1 +1,1 @@
-hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@84.38.185.57:36117?security=tls&amp;obfs=salamander&amp;obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d&amp;insecure=1&amp;allowInsecure=1&amp;sni=us3.lumacache.com#%40orangevpns_bot%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
+hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=eqzkfwjlso4xl4dn&amp;insecure=0&amp;sni=dl.shayanshopsoftnew.ir#%20%40VConfing
