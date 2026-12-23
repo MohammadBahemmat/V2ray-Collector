@@ -1,4 +1,4 @@
-Invalid Telegram Channels — 2026-12-23T02:07:41.568733+00:00
+Invalid Telegram Channels — 2026-12-23T02:29:11.908046+00:00
 
 savteam
 enzewa_network
@@ -19,5 +19,3 @@ ablnet7
 serverstm
 vegaas_vpn
 proxy_kafee
-outline_vpn
-oneclickvpnkeys
