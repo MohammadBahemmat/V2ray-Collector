@@ -1,2 +1,1 @@
-hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@204.115.18.151:8443?insecure=1&amp;sni=hk01.static-s3.org#
-hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?alpn=h3&amp;fp=chrome&amp;obfs=salamander&amp;obfs-password=eqzkfwjlso4xl4dn&amp;security=tls&amp;sni=dl.shayanshopsoftnew.ir#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8D%BB
+hysteria2://kimvkvwo4gmzidpy@dl.shayanshopsoftnew.ir:27822?alpn=h3&amp;fp=chrome&amp;obfs=salamander&amp;obfs-password=eqzkfwjlso4xl4dn&amp;security=tls&amp;sni=dl.shayanshopsoftnew.ir#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%A7%8B
