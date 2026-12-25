@@ -1,7 +1,1 @@
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337/?insecure=1#%F0%9F%8E%8436@oneclickvpnkeys
-hysteria2://dongtaiwang.com@#%F0%9F%8C%8D250929%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::4]:22000/?insecure=1&amp;sni=www.microsoft.com#%E2%9D%8434@oneclickvpnkeys
-hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733/?insecure=1&amp;sni=qq.edgeo.site#%F0%9F%8E%8463@oneclickvpnkeys
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751/?insecure=1&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;sni=api.push.apple.com#%F0%9F%8E%849@oneclickvpnkeys
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.237.61:47751/?insecure=1&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;sni=api.push.apple.com#%E2%9D%842@oneclickvpnkeys
-hysteria2://nz8caj29x7mss3wr@135.126.121.90:34966?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=6geq0safp8dq46zn&amp;insecure=0&amp;pinSHA256=14c5a84f3911ac6fd609263ce4c4c77ab00fa382bc0b39c25220bbc5515106fa&amp;sni=www.cloudwave.solutions#@𝐒𝐞𝐫𝐯𝐞𝐫𝐆𝐨𝐝2
+hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
