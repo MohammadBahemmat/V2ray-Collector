@@ -1,1 +1,2 @@
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&amp;path=%2f#%F0%9F%87%BA%F0%9F%87%B8%20%40freedom_iran_npv%20%2820%29
+hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@181.214.99.162:35000?security=tls&amp;obfs=salamander&amp;obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&amp;insecure=1&amp;sni=api.kermanshahi.org#
+hysteria2://vpNJEY@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram@vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#
