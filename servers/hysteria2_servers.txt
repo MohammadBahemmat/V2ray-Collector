@@ -1,4 +1,2 @@
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&amp;insecure=0&amp;sni=171.22.183.158#%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%20%D8%AF%D8%A7%D8%A6%D9%85%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%F0%9F%8E%90%20TelegramID%20%E2%8C%B2Express_freevpn%20%F0%9F%AA%A9
-hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40config_Qavi
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-hysteria2://dongtaiwang.com@#%F0%9F%8C%8D250929%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
+hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=eqzkfwjlso4xl4dn&amp;insecure=0&amp;sni=dl.shayanshopsoftnew.ir#%20%E2%9A%9C%EF%B8%8F%F0%9D%97%9D%F0%9D%97%BC%F0%9D%97%B6%F0%9D%97%BB%20%E2%9E%A0%5BTelegram%3Atik7net_vpn%5D
+hysteria2://dongtaiwang.com@#%F0%9F%8C%8D250880%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
