@@ -1,2 +1,1 @@
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?security=tls&amp;insecure=0&amp;sni=ma2.freeguard.org#%F0%9F%87%BA%F0%9F%87%B8251192%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&amp;obfs=salamander&amp;obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&amp;sni=152.32.254.68#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20Hong%20Kong%20%7C%20%E2%8F%B11462ms%20%7C%20%E2%9A%A1503KB%2Fs%20%7C%20%40NamazVPN
