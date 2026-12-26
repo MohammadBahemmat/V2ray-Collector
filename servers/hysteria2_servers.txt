@@ -1,2 +1,1 @@
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&amp;path=%2f#%F0%9F%87%BA%F0%9F%87%B8%20%40freedom_iran_npv%20%2820%29
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.251.208.165:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#
+hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@84.38.185.57:36117?security=tls&amp;obfs=salamander&amp;obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d&amp;insecure=1&amp;allowInsecure=1&amp;sni=us3.lumacache.com#%40orangevpns_bot%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
