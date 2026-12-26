@@ -1,2 +1,1 @@
-socks5://183.106.215.208:1080
-socks5://ks8783236c597:-D3s0GRfhYcd9Z4vaBy04ina@87.83.236.186:62000
+socks5://@Enkelte_notif:@Notif_Chat@205.198.66.189:2470
