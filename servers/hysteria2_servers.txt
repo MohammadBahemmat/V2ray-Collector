@@ -1,4 +1,8 @@
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::4]:22000/?insecure=1&amp;sni=www.microsoft.com#%E2%9D%8434@oneclickvpnkeys
-hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733/?insecure=1&amp;sni=qq.edgeo.site#%F0%9F%8E%8463@oneclickvpnkeys
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751/?insecure=1&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;sni=api.push.apple.com#%F0%9F%8E%849@oneclickvpnkeys
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.237.61:47751/?insecure=1&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;sni=api.push.apple.com#%E2%9D%842@oneclickvpnkeys
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&amp;path=%2f#@V2ray_Collector
+hysteria2://0eb8aa8e7d845ff385fb1f6307c8a95a@62.60.239.64:8443?sni=vienna.allgoodvpn.su#@V2ray_Collector
+hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy1.kipfel.dev:33000#@V2ray_Collector
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.251.208.165:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?sni=la.freeguard.org#@V2ray_Collector
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?security=tls&amp;insecure=0&amp;sni=ma2.freeguard.org#%F0%9F%87%BA%F0%9F%87%B8251192%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net&amp;allow_insecure=1#@V2ray_Collector
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=1&amp;security=tls&amp;sni=app.streamru30.net#@V2ray_Collector
