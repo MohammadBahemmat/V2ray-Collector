@@ -1,2 +1,1 @@
-tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.124.153:33556?sni=quick2.634570.xyz&amp;congestion_control=cubic&amp;alpn=h3#@V2ray_Collector
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?sni=quick2.634570.xyz&amp;congestion_control=cubic&amp;udp_relay_mode=native&amp;alpn=h3#@V2ray_Collector
