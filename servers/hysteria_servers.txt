@@ -1,1 +1,15 @@
-hysteria://62.210.196.68:26691?auth_str=dongtaiwang.com&auth=dongtaiwang.com&upmbps=11
+hysteria://198.200.57.142:22335/?insecure=1&auth=github.com/Alvin9999-newpac/fanqiang&upmbps=11&downmbps=55&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-729
+hysteria://5.83.129.143:26691?alpn=h3&auth_str=dongtaiwang.com&downmbps=55
+hysteria://5.83.129.153:20088?alpn=h3&auth_str=dongtaiwang.com&downmbps=1000&obfsParam=&protocol=udp&insecure=1&peer=apple.com&sub_tag=C002-260622&upmbps=500&udp=true#%F0%9F%87%A9%F0%9F%87%AADE_11%7C795KB%2Fs%7CC002-260622%2001
+hysteria://5.83.129.90:54177?alpn=h3&auth_str=dongtaiwang.com&downmbps=1000&obfsParam=&protocol=udp&insecure=1&peer=apple.com&sub_tag=C002-260622&upmbps=500&udp=true#%F0%9F%87%A9%F0%9F%87%AADE_5%7C600KB%2Fs%7CC002-260622%2001
+hysteria://dongtaiwang.com@137.175.82.41:20022?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1063
+hysteria://dongtaiwang.com@137.175.82.43:20022?upmbps=20&downmbps=20&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-895
+hysteria://dongtaiwang.com@137.175.82.44:20022?upmbps=11&downmbps=55&security=tls&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1509
+hysteria://dongtaiwang.com@137.175.82.44:20022?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-261
+hysteria://dongtaiwang.com@163.172.117.163:36699?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%AB%F0%9F%87%B7FR-326
+hysteria://dongtaiwang.com@38.6.222.130:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-950
+hysteria://dongtaiwang.com@38.6.222.131:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1348
+hysteria://dongtaiwang.com@38.6.222.132:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-700
+hysteria://dongtaiwang.com@62.210.124.132:24667?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%AB%F0%9F%87%B7FR-306
+hysteria://dongtaiwang.com@62.210.28.175:24667?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%AB%F0%9F%87%B7FR-312
+hysteria://github.com%2FAlvin9999-newpac%2Ffanqiang@198.200.57.142:22335?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1947
