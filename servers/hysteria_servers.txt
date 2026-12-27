@@ -1,1 +1,1 @@
-hysteria://204.202.24.21:35678?alpn=h3&auth=dongtaiwang.com&downmbps=20&password=dongtaiwang.com&servername=www.bing.com&insecure=1&peer=www.bing.com&upmbps=20&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8US_1%7C1.1MB%2Fs
+hysteria://62.210.196.68:26691?auth_str=dongtaiwang.com&auth=dongtaiwang.com&upmbps=11
