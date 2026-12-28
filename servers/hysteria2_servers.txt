@@ -1,1 +1,1 @@
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?insecure=1&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;sni=api.push.apple.com#%40filembad
+hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=eqzkfwjlso4xl4dn&amp;insecure=0&amp;sni=dl.shayanshopsoftnew.ir#%20%40VConfing
