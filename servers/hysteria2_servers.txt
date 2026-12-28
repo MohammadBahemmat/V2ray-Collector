@@ -1,1 +1,1 @@
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?insecure=1&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;sni=api.push.apple.com#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%AB%90
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?insecure=1&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;sni=api.push.apple.com#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8D%8D
