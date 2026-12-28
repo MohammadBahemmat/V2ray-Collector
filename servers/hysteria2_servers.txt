@@ -1,1 +1,2 @@
-hysteria2://NL2026hy@147.45.149.88:8443?obfs=salamander&amp;obfs-password=SalamanderNL2026&amp;sni=nl.nobelchat.ru#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8D%A7
+hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444/?insecure=1&amp;sni=www.lovelive-anime.jp#%F0%9F%9A%B9100@v2ray_configs_pools
+hysteria2://NL2026hy@147.45.149.88:8443?obfs=salamander&amp;obfs-password=SalamanderNL2026&amp;sni=nl.nobelchat.ru#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8D%8A
