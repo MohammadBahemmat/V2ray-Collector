@@ -1,2 +1,1 @@
-hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?security=tls&amp;obfs=salamander&amp;obfs-password=141bykif4148rtll&amp;insecure=0&amp;sni=31.76.27.151#vpnbaz
-hysteria2://NL2026hy@147.45.149.88:8443?security=tls&amp;obfs=salamander&amp;obfs-password=SalamanderNL2026&amp;insecure=0&amp;sni=nl.nobelchat.ru#vpnbaz
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.212.57.108:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#
