@@ -1,1 +1,1 @@
-hysteria2://f4d39393-f6ab-473b-83fe-fe7bd3cbc5d7@hy2.kipfel.dev:33000?sni=hy2.kipfel.dev&amp;mport=33000-39000#%F0%9F%87%AF%F0%9F%87%B5%40zyzzzoao
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.212.57.108:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#
