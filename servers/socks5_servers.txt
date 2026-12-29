@@ -1,1 +1,5 @@
-socks5://@Enkelte_notif:@Notif_Chat@205.198.66.189:2470
+socks5://KUs4xRXd:480w0Yy4@221.133.22.195:62000
+socks5://UBXich0K:VvUAFi2E@72.57.228.30:62000
+socks5://ks8783236c597:-D3s0GRfhYcd9Z4vaBy04ina@87.83.236.186:62000
+socks5://route164JIa2CBPxfy:VAwyJQX0iKMJiyCw5UVK9wGH@103.14.164.126:42000
+socks5://ufCobhydz4Wd:JdFlrZhqHP@69.16.157.244:1080
