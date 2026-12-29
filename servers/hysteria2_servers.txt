@@ -1,5 +1,1 @@
-hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?security=tls&amp;obfs=salamander&amp;obfs-password=141bykif4148rtll&amp;insecure=0&amp;sni=31.76.27.151#%40V2ray_Alpha%E2%9B%B2%201
-hysteria2://NL2026hy@147.45.149.88:8443?security=tls&amp;obfs=salamander&amp;obfs-password=SalamanderNL2026&amp;insecure=0&amp;sni=nl.nobelchat.ru#Tel-%40ProxyMtAlpha%F0%9F%AA%86%205
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-hysteria2://f4d39393-f6ab-473b-83fe-fe7bd3cbc5d7@hy2.kipfel.dev:33000?sni=hy2.kipfel.dev&amp;mport=33000-39000#%F0%9F%87%AF%F0%9F%87%B5%40zyzzzoao
-hysteria2://vpnjeY@179.61.138.145:36264?obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;sni=de2.jey.cc.cd#%F0%9F%87%A9%F0%9F%87%AA253331%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://vpnjeY@179.61.138.145:36264?obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;sni=de2.jey.cc.cd#%F0%9F%87%A9%F0%9F%87%AA253380%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
