@@ -1,4 +1,4 @@
-Invalid Telegram Channels — 2026-12-29T12:50:08.632579+00:00
+Invalid Telegram Channels — 2026-12-29T13:07:10.273254+00:00
 
 bulletin_siah
 v2rez
@@ -11,7 +11,3 @@ myvless
 akhbarforiir24
 configprxy
 ablnet7
-iproxychannel
-kiava
-confingv2raayng
-father_vpn
