@@ -1,1 +1,2 @@
-hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444/?insecure=1&amp;sni=www.lovelive-anime.jp#%F0%9F%9A%B9100@v2ray_configs_pools
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?security=tls&amp;insecure=0&amp;sni=171.22.183.158#%F0%9F%86%94%EF%B8%8F%20%7C%20%40Eag1e_YT%E3%80%8E%F0%9F%87%B3%F0%9F%87%B1%C2%B9%C2%B3%E2%81%B4%C2%B9%E3%80%8F
+hysteria2://f4d39393-f6ab-473b-83fe-fe7bd3cbc5d7@hy2.kipfel.dev:33000?sni=hy2.kipfel.dev&amp;mport=33000-39000#%F0%9F%87%AF%F0%9F%87%B5%40zyzzzoao
