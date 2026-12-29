@@ -1,3 +1,2 @@
-socks5://UBXich0K:VvUAFi2E@72.57.228.87:62000#MX%20-%20zhuhai.uk
-socks5://gebHTLF6:APJ7RmY9@202.155.99.222:62000#ID%20-%20zhuhai.uk
-socks5://x0dM1dTw:ZWCdC3C1@103.248.150.166:42000#JP%20-%20zhuhai.uk%2002
+socks5://102.38.130.154:1080
+socks5://182.50.168.171:1080
