@@ -1,4 +1,2 @@
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.164.147:47751?insecure=1&amp;sni=api.push.apple.com&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%F0%9F%87%B3%F0%9F%87%B1254045%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751?security=tls&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;insecure=1&amp;sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1254053%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.237.61:47751?security=tls&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;insecure=1&amp;sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1254046%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&amp;sni=www.microsoft.com#%F0%9F%8E%8535@oneclickvpnkeys
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751/?insecure=1&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;sni=api.push.apple.com#%E2%98%83%EF%B8%8F3@oneclickvpnkeys
