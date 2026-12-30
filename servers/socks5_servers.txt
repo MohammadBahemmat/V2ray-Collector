@@ -1,1 +1,2 @@
-socks5://@Enkelte_notif:@Notif_Chat@205.198.66.189:2470
+socks5://111:111@47.76.186.28:11408#HK%20-%20zhuhai.uk%2002
+socks5://y2stTQnf:wj2sNvDu@45.201.39.74:62000#TH%20-%20zhuhai.uk%2002
