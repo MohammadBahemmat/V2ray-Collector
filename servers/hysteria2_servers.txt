@@ -1,2 +1,2 @@
-hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?security=tls&amp;obfs=salamander&amp;obfs-password=141bykif4148rtll&amp;insecure=0&amp;sni=31.76.27.151#@ConfingV2RaayNG
-hysteria2://NL2026hy@147.45.149.88:8443?security=tls&amp;obfs=salamander&amp;obfs-password=SalamanderNL2026&amp;insecure=0&amp;sni=nl.nobelchat.ru#Joinbede@ConfingV2RaayNG
+hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?security=tls&amp;obfs=salamander&amp;obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&amp;insecure=1&amp;sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20Join%20us%20%7C%20%40Nexus_nett
