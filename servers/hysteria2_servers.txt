@@ -1,2 +1,2 @@
-hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?security=tls&amp;obfs=salamander&amp;obfs-password=141bykif4148rtll&amp;insecure=0&amp;sni=31.76.27.151#vpnbaz
-hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40EXPRESSVPN_420
+hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?security=tls&amp;obfs=salamander&amp;obfs-password=141bykif4148rtll&amp;insecure=0&amp;sni=31.76.27.151#@ConfingV2RaayNG
+hysteria2://NL2026hy@147.45.149.88:8443?security=tls&amp;obfs=salamander&amp;obfs-password=SalamanderNL2026&amp;insecure=0&amp;sni=nl.nobelchat.ru#Joinbede@ConfingV2RaayNG
