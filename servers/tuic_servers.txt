@@ -1,1 +1,1 @@
-tuic://b831381d-6324-4d53-ad4f-8cda48b30811:p@t.example:443#n
+tuic://c6898f49-359a-4211-b2f2-dad8af91ecf8:bcbc51ba0a32e30cfd675ebfe9116db2@179.254.94.184:8444?congestion_control=bbr&amp;udp_relay_mode=native&amp;alpn=h3&amp;sni=www.bing.com&amp;allowInsecure=1#@V2ray_Collector
