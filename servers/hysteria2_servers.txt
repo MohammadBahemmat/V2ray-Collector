@@ -1,2 +1,3 @@
-hysteria2://vn6ur865fuguzrhm@156.231.116.252:10646?obfs=salamander&amp;obfs-password=bstvav34c52yyiry&amp;sni=156.231.116.252#%F0%9F%87%AF%F0%9F%87%B5254686%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://vpnjeY@#%F0%9F%8C%8D254668%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
+hysteria2://vn6ur865fuguzrhm@156.231.116.252:10646?obfs=salamander&amp;obfs-password=bstvav34c52yyiry&amp;sni=156.231.116.252#%F0%9F%87%AF%F0%9F%87%B5254735%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
+hysteria2://vpnjeY@#%F0%9F%8C%8D254717%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
