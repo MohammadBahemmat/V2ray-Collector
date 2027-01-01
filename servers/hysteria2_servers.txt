@@ -1,1 +1,1 @@
-hysteria2://2G_dbhIQSi7Od8_dQT3t9Ev-d9VSo8Uw@jdvyeet.figlimigli.ink:43862?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=2G_dbhIQSi7Od8_dQT3t9Ev-d9VSo8Uw&amp;insecure=0&amp;sni=jdvyeet.figlimigli.ink#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20Hysteria2%20%7C%20%40CONFIG_FRE
+hysteria2://wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-@yukari.leeinx.com:443?insecure=1&amp;obfs=salamander&amp;obfs-password=salamander&amp;sni=yukari.leeinx.com#
