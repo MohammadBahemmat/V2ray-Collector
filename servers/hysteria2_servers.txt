@@ -1,1 +1,1 @@
-hysteria2://e99789c6898d4203bcd49ffa4f1aa6c4@88.210.10.197:59591?alpn=h3&amp;obfs=salamander&amp;obfs-password=pv89kly46rg8hhfu&amp;security=tls&amp;sni=#%40filembad
+hysteria2://e99789c6898d4203bcd49ffa4f1aa6c4@88.210.10.197:59591?security=tls&amp;fm=%7B%22udp%22%3A%5B%7B%22settings%22%3A%7B%22password%22%3A%22pv89kly46rg8hhfu%22%7D%2C%22type%22%3A%22salamander%22%7D%5D%7D#%40filembad
