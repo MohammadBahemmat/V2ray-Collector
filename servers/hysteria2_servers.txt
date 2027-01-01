@@ -1,1 +1,2 @@
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&amp;obfs=salamander&amp;obfs-password=Telegram%40vpnjey&amp;insecure=0&amp;sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
+hysteria2://2G_dbhIQSi7Od8_dQT3t9Ev-d9VSo8Uw@jdvyeet.figlimigli.ink:43862?security=tls&amp;obfs=salamander&amp;alpn=h3&amp;obfs-password=2G_dbhIQSi7Od8_dQT3t9Ev-d9VSo8Uw&amp;insecure=0&amp;sni=jdvyeet.figlimigli.ink#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20Hysteria2%20%7C%20%40CONFIG_FRE
+hysteria2://e99789c6898d4203bcd49ffa4f1aa6c4@88.210.10.197:59591?alpn=h3&amp;obfs=salamander&amp;obfs-password=pv89kly46rg8hhfu&amp;security=tls&amp;sni=#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8C%9A
