@@ -1,6 +1,10 @@
-trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.21.70.21:8080?security=none&amp;type=ws&amp;host=id1.nathaya.web.id&amp;path=%2Ftrojan&amp;fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%221%22%5D%2C%20%22delays%22%3A%20%5B%224%22%5D%2C%20%22maxSplit%22%3A%20%22355%22%7D%7D%5D%7D#[223694]
-trojan://humanity@104.18.32.47:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#v2ray_configs_pool-187
-trojan://humanity@108.162.194.134:443?path=%2Fassignment&amp;security=tls&amp;insecure=0&amp;host=www.pleadcourt.org&amp;type=ws&amp;allowInsecure=0&amp;sni=www.pleadcourt.org#
-trojan://humanity@172.64.152.23:443?path=%2Fassignment&amp;security=tls&amp;host=www.calmlunch.com&amp;type=ws&amp;sni=www.calmlunch.com#
-trojan://humanity@www.multiplydose.com:443?path=%2Fassignment&amp;security=tls&amp;insecure=1&amp;fp=chrome&amp;type=ws&amp;allowInsecure=1&amp;sni=www.multiplydose.com#
-trojan://mitivpn@188.114.96.3:443?type=ws&amp;security=tls&amp;path=%2F31641%2Fmitivpn&amp;host=www.clouds.lifestyle&amp;sni=www.clouds.lifestyle&amp;alpn=h3%2Ch2%2Chttp%2F1.1&amp;fp=firefox#
+trojan://5a2c16f9@172.64.154.211:443?path=%2F&amp;security=tls&amp;host=snippets.kkii.eu.org&amp;type=ws&amp;sni=snippets.kkii.eu.org#
+trojan://Sp3eDVp@51.77.71.131:443?security=tls#[223714]
+trojan://dc59711e-f5c9-4c4f-a5e7-502a0c785561@216.167.38.175:443?allowInsecure=0&amp;sni=216-167-38-175.sslip.io#
+trojan://ec372a36-5e22-4901-84dc-a1b1f68bcb20@152.175.12.244:55619?allowInsecure=1&amp;sni=www.biliimg.com#
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?allowInsecure=0&amp;sni=be1.vpnjantit.com#
+trojan://humanity@104.18.32.47:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#%40filembad
+trojan://m0wFc9UR%2BMwSL5CghQZIog%3D%3D@51.75.118.79:20330?fp=chrome&amp;pbk=08JYN7QtWBv67E7aWlIKrbmpCGTWYjapI9DdfW7N7S8&amp;security=reality&amp;sid=694c623c5167c8ac&amp;sni=dl.google.com&amp;spx=%2Ff98aefa3f874aa8&amp;type=tcp#%F0%9F%9B%9C%20Nexus%20Net%20%7C%2020
+trojan://mitivpn@188.114.96.3:443?type=ws&amp;security=tls&amp;path=%2F31641%2Fmitivpn&amp;host=www.clouds.lifestyle&amp;sni=www.clouds.lifestyle&amp;alpn=h3%2Ch2%2Chttp%2F1.1&amp;fp=firefox#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%91%BB
+trojan://mitivp…
+trojan://trojan@104.26.12.31:8443?path=%2F&amp;security=tls&amp;host=fofang.pages.dev&amp;type=ws&amp;sni=fofang.pages.dev#
