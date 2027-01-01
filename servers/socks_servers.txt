@@ -1,1 +1,5 @@
-socks://Og@185.180.131.192:9999#%F0%9F%87%AE%F0%9F%87%B7255830%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+socks://MFVDV0x4elc0VDNZbHFYaThnY3JsMFRvOkBWaXBfZnJhZ21lbnRfdjJyYXk@fi-esp.pvdata.host:1080#@KAFING_2
+socks://MFVDV0x4elc0VDNZbHFYaThnY3JsMFRvOkBWaXBfZnJhZ21lbnRfdjJyYXk@pl-tor.pvdata.host:1080#@KAFING_2
+socks://Og@185.180.131.192:9999#@DALTON_PING
+socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.30:62000#@meliproxyy
+socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#@meliproxyy
