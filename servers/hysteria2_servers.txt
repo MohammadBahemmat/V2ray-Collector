@@ -1,1 +1,1 @@
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@23.81.37.216:2443?sni=wa.freeguard.org#%F0%9F%87%AC%F0%9F%87%A7%20Hy2%20%40freedom_iran_npv%20%284%29
+hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&amp;obfs=salamander&amp;obfs-password=ovhugc2itg9w5jyx&amp;insecure=0&amp;sni=dash.mahdighofran.xyz#%40EXPRESSVPN_420
