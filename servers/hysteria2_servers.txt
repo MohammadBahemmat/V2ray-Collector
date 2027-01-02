@@ -1,2 +1,6 @@
-hysteria2://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@31.76.19.245:24446/?sni=zerovpnn.duckdns.org#%F0%9F%87%AB%F0%9F%87%AE257022%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-hysteria2://dongtaiwang.com@#%F0%9F%8C%8D256899%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@31.76.19.245:24446/?sni=zerovpnn.duckdns.org#%F0%9F%87%AB%F0%9F%87%AE257071%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
+hysteria2://NL2026hy@147.45.149.88:8443/?obfs=salamander&amp;obfs-password=SalamanderNL2026&amp;sni=nl.nobelchat.ru#%F0%9F%91%BD8@oneclickvpnkeys
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443/?insecure=1&amp;sni=ma2.freeguard.org#%F0%9F%91%BD45@oneclickvpnkeys
+hysteria2://capadm0121188a%3A7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8444/?insecure=1&amp;obfs=salamander&amp;obfs-password=KCxd7iT2uwrrWvLM&amp;sni=vpn.local#%F0%9F%91%BD44@oneclickvpnkeys
+hysteria2://dongtaiwang.com@#%F0%9F%8C%8D256948%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::14]:22000/?insecure=1&amp;sni=www.microsoft.com#%F0%9F%92%A58@oneclickvpnkeys
