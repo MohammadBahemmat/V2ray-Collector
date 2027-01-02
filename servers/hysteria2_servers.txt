@@ -1,1 +1,1 @@
-hysteria2://ixyvbhhvhx47b6pe@ie3bmkh0.zibayeman.com:22297?alpn=h2%2Chttp%2F1.1%2Ch3&amp;fp=chrome&amp;obfs=salamander&amp;obfs-password=4p9gcd2neu4uqx3s&amp;security=tls&amp;sni=ie3bmkh0.zibayeman.com#%40filembad
+hysteria2://ixyvbhhvhx47b6pe@ie3bmkh0.zibayeman.com:22297?alpn=h2%2Chttp%2F1.1%2Ch3&amp;fp=chrome&amp;obfs=salamander&amp;obfs-password=4p9gcd2neu4uqx3s&amp;security=tls&amp;sni=ie3bmkh0.zibayeman.com#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8D%AA
