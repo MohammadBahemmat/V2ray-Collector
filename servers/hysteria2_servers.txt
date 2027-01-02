@@ -1,4 +1,2 @@
-hysteria2://5msde2j7ysoafgee@matchmaking.metsima.com:52029?alpn=h3&amp;fp=chrome&amp;obfs=salamander&amp;obfs-password=5wlcn3lho0wm4vvo&amp;security=tls&amp;sni=matchmaking.metsima.com#@meliproxyy
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.254.185.207:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#
-hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@5.175.249.174:35000?security=tls&amp;obfs=salamander&amp;obfs-password=%40JavidnamanIran-Javid-SHAH-KingRezaPahlavi&amp;insecure=0&amp;sni=api.kermanshahi.org#%54%65%6C%65%67%72%61%6D%20%3A%20%40%56%32%79%6E%70%76
-hysteria2://e3690fe734c0c35f9a54c7c4@35.212.223.123:443?insecure=1&amp;sni=www.bing.com&amp;pinSHA256=081e4cb69757f20451447a50664b511c43bbee2fc8ca4278b731752c73826430#
+hysteria2://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@31.76.19.245:24446/?sni=zerovpnn.duckdns.org#%F0%9F%87%AB%F0%9F%87%AE257022%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+hysteria2://dongtaiwang.com@#%F0%9F%8C%8D256899%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
