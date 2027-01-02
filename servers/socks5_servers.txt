@@ -1,2 +1,1 @@
 socks5://127.0.0.1:10880/#Telegram=@vasl_bashim
-socks5://212.237.217.194:3129
