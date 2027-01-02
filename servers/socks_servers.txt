@@ -1,1 +1,2 @@
-socks://QXppcl83MjRkYWYwZmM1YzFhNWIyMTY6QXppcl83MjRkYWYwZmM1YzFhNWIyMTY@panel.azirlink.net:8443#%40V2xay
+socks://MFVDV0x4elc0VDNZbHFYaThnY3JsMFRvOkBWaXBfZnJhZ21lbnRfdjJyYXk@fi-esp.pvdata.host:1080#@KAFING_2
+socks://MFVDV0x4elc0VDNZbHFYaThnY3JsMFRvOkBWaXBfZnJhZ21lbnRfdjJyYXk@pl-tor.pvdata.host:1080#@KAFING_2
