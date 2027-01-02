@@ -1,13 +1,4 @@
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@158.247.253.243:443?headerType=none&amp;allowInsecure=1&amp;sni=connectgraduateswithjobopeningsandgrowprofessionally.com&amp;insecure=1&amp;type=tcp&amp;security=tls#%F0%9F%87%B8%F0%9F%87%AATel%20%3A%20%40SERVER_DNS
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@167.88.61.52:443?security=tls#[213422]
-trojan://0c075281-23c1-4e73-b52f-86e6991a537c@52.192.191.112:443?path=%2Fpg%2Fli8571-f86256e9bb5299f2&amp;security=tls&amp;insecure=0&amp;host=yabvu.77x.xiu003.cc.cd&amp;type=ws&amp;allowInsecure=0&amp;sni=yabvu.77x.xiu003.cc.cd#[
-trojan://3894ad18-8878-455b-87db-40118bd3fff7@cf.syjc.xyz:443?allowInsecure=1&amp;sni=relax-stationery-computer-craig.trycloudflare.com&amp;ws=1&amp;wspath=/?ed=2048#
-trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#
-trojan://MiTiVPN@188.114.97.6:443?path=%2Fed%3Dmitivpn&amp;security=tls&amp;alpn=http%2F1.1&amp;insecure=0&amp;host=wwww.95r.ir&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=wwww.95r.ir#@ZedBaz_vpn
-trojan://RLjzvEoGuP@94.182.155.11:8080?security=none&amp;type=tcp&amp;headerType=none#https://t.me/ConfigX2ray
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&amp;sni=hk.catxstar.com&amp;fp=chrome&amp;type=tcp&amp;headerType=none#[32030]
-trojan://d1e0d5c7dbed396179a7dcb2a78ac04f@13.62.47.226:8448?security=tls&amp;sni=13-62-47-226.sslip.io&amp;fp=chrome&amp;type=tcp#%40JangIranLive
-trojan://d603e37661ee2d1@ip.feywebsite.ir:8443?mode=auto&amp;path=%2F&amp;security=tls&amp;alpn=h2&amp;extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;insecure=0&amp;host=sn3.asukasimp.com&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=0&amp;sni=sn3.asukasimp.com#%F0%9F%87%BA%F0%9F%87%B8SERVER%20DNS
-trojan://humanity@104.18.32.47:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=%2Fassignment#v2ray_configs_pool-143
-trojan://humanity@188.114.98.0:443?security=tls&amp;sni=www.creationlong.org&amp;type=ws&amp;host=www.creationlong.org&amp;path=%2Fassignment#[32023]
-trojan://tbrFFLxn0dPeYsH7jc6HTM2SVAuN0vcIeaPwF0g3ixA%3D@65.109.187.12:52652?security=none&amp;headerType=none&amp;type=tcp#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%A6%84
+trojan://0c075281-23c1-4e73-b52f-86e6991a537c@52.192.191.112:443?path=%2Fpg%2Fli8571-f86256e9bb5299f2&amp;security=tls&amp;insecure=0&amp;host=yabvu.77x.xiu003.cc.cd&amp;type=ws&amp;allowInsecure=0&amp;sni=yabvu.77x.xiu003.cc.cd#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%A5%95
+trojan://RLjzvEoGuP@94.182.155.11:8080?security=none&amp;type=tcp&amp;headerType=none#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8D%8D
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?security=tls&amp;alpn=h2&amp;insecure=0&amp;fp=chrome&amp;type=grpc&amp;serviceName=reserve&amp;allowInsecure=0&amp;sni=lv.bloody-vpn.fun#%F0%9F%87%B1%F0%9F%87%BB%20IR-Tunnel%20%40freedom_iran_npv%20%287%29
+trojan://d1e0d5c7dbed396179a7dcb2a78ac04f@13.62.47.226:8448?security=tls&amp;sni=13-62-47-226.sslip.io&amp;fp=chrome&amp;type=tcp#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%98%B5%E2%80%8D%F0%9F%92%AB

@@ -1,5 +1,1 @@
 socks5://127.0.0.1:1080/#%40DarkHub_VPN
-socks5://JPjarpW3:ao3W5ZML@168.222.8.78:42000#TH%20-%20zhuhai.uk%2003
-socks5://h87527jJ:fAgE2jqK@151.246.108.99:42000#TH%20-%20zhuhai.uk%2004
-socks5://ks878449260d:YlRoWvE0dL_cUqS94wPeKnA4@87.84.49.245:62000#TH%20-%20zhuhai.uk
-socks5://userLjVB:Ks4Iab43@82.47.152.44:42000#TH%20-%20zhuhai.uk%2002
