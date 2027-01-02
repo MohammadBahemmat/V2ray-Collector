@@ -1,2 +1,1 @@
-socks5://78.28.76.38:1080
-socks5://@Enkelte_notif:@Notif_Chat@205.198.66.189:2470
+socks5://127.0.0.1:1080/#%40DarkHub_VPN
