@@ -1,3 +1,1 @@
-hysteria2://5msde2j7ysoafgee@matchmaking.metsima.com:52029?alpn=h3&amp;fp=chrome&amp;obfs=salamander&amp;obfs-password=5wlcn3lho0wm4vvo&amp;security=tls&amp;sni=matchmaking.metsima.com#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20Espoo%20%7C%20%E2%8F%B11940ms%20%7C%20%E2%9A%A1991KB%2Fs%20%7C%20%40NamazVPN
-hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?security=tls&amp;obfs=salamander&amp;obfs-password=141bykif4148rtll&amp;insecure=0&amp;sni=31.76.27.151#
-hysteria2://ixyvbhhvhx47b6pe@ie3bmkh0.zibayeman.com:22297?alpn=h2%2Chttp%2F1.1%2Ch3&amp;fp=chrome&amp;obfs=salamander&amp;obfs-password=4p9gcd2neu4uqx3s&amp;security=tls&amp;sni=ie3bmkh0.zibayeman.com#%40%E1%B4%9B%E1%B4%8F%E1%B4%8F%E1%B4%9B%EA%9C%B0%EA%9C%B0%E1%B4%80%CA%80%E1%B4%80%C9%B4%C9%A2%C9%AA%F0%9F%8D%AA
+hysteria2://ixyvbhhvhx47b6pe@ie3bmkh0.zibayeman.com:22297?alpn=h2%2Chttp%2F1.1%2Ch3&amp;fp=chrome&amp;obfs=salamander&amp;obfs-password=4p9gcd2neu4uqx3s&amp;security=tls&amp;sni=ie3bmkh0.zibayeman.com#%40filembad
